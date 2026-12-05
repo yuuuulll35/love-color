@@ -823,7 +823,7 @@ function render() {
         <button class="btn" type="button" data-act="edit">테스트 다시하기</button>
       </div>
     </section>
-    <p class="foot credit">@gimyunseul92364</p>`;
+    <p class="foot credit">@gimgane051407</p>`;
 
   document.body.dataset.view = 'result';
   result.hidden = false;
